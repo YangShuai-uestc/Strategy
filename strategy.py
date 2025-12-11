@@ -247,7 +247,7 @@ def plot_performance(strategy, init_cash):
 
 # ===================== 6. 主函数 =====================
 def main():
-    ETF_CODE = "512890"  # 中证传媒ETF
+    ETF_CODE = "512890"  # 红利低波ETF
     INIT_CASH = 100000.0
 
     etf_weekly_data = get_etf_weekly_price(ETF_CODE)
